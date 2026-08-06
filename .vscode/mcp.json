@@ -1,0 +1,20 @@
+{
+	"servers": {
+		"bitacora": {
+			"type": "stdio",
+			"command": "node",
+			"args": [
+				"C:/Users/BK71333/.copilot/mcp/bitacora/src/server.js"
+			],
+			"env": {}
+		},
+		"bitbucket": {
+			"type": "stdio",
+			"command": "node",
+			"args": [
+				"C:/Users/BK71333/.copilot/mcp/bitbucket/index-standalone.js"
+			],
+			"env": {}
+		}
+	}
+}

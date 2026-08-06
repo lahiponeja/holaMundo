@@ -1,0 +1,5 @@
+{
+    "github.copilot.chat.anthropic.tools.websearch.userLocation": {},
+    "chat.agent.enabled": true,
+    "github.copilot.chat.agent.autoFix": true
+}
